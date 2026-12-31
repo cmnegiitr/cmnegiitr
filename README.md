@@ -20,7 +20,7 @@ Bengaluru, India 🇮🇳
 
 ## 👨‍🔬 About Me
 
-I’m a PhD researcher at **IIT Roorkee** and work in industrial AI and digital transformation at **Siemens**. I bring more than 15 years of experience in industrial automation, manufacturing and applied AI.
+I’m a PhD researcher at **IIT Roorkee** and working in Industrial Giant . I bring more than 17 years of experience in industrial automation, manufacturing and applied AI.
 
 My research connects **computer vision, robot learning and AI agents**. I study how robots can use visual feedback and memory to detect failed actions, adapt to changes and work alongside people.
 
